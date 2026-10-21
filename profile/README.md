@@ -1,48 +1,52 @@
 <div align="center">
   <h1>BeatAPI</h1>
-  <p><strong>Open-source, local-first AI media tools powered by BeatAPI.</strong></p>
-  <p>Create locally. Generate through one API.</p>
+  <p><strong>The professional capability layer for any agent.</strong></p>
+  <p>Open-source workspaces and tools for creating, researching, and working with AI agents.</p>
   <p>
     <a href="https://github.com/BeatAPI/BeatDesign">BeatDesign</a> ·
-    <a href="https://beatapi.github.io/depth-video-studio/">Try Depth Video Studio</a> ·
-    <a href="https://github.com/BeatAPI/awesome-minimax-h3-prompts">H3 Prompt Library</a> ·
+    <a href="https://github.com/BeatAPI/BeatGEO">BeatGEO</a> ·
+    <a href="https://github.com/BeatAPI/BeatBrowser">BeatBrowser</a> ·
     <a href="https://beatapi.io">BeatAPI</a> ·
-    <a href="https://x.com/BeatAPIio">X</a>
+    <a href="https://docs.beatapi.io">API Docs</a>
   </p>
 </div>
 
 ---
 
-## Start with BeatDesign
+## Explore our open-source projects
 
-[**BeatDesign**](https://github.com/BeatAPI/BeatDesign) is our open-source, local-first AI media workbench: generate on a Canvas, edit on a timeline, keep source media and project history local, and let any MCP-capable Agent work on the same project beside you.
+| Project | What you can do | Explore |
+| --- | --- | --- |
+| [**BeatDesign**](https://github.com/BeatAPI/BeatDesign) | Create images and videos on a local Canvas, edit them on a timeline, and let an MCP-capable agent work in the same project. | [Website](https://beatapi.io/design) · [Get started](https://github.com/BeatAPI/BeatDesign#quick-start) |
+| [**BeatGEO**](https://github.com/BeatAPI/BeatGEO) | Track brand mentions and citations in AI answers, keep the evidence, record improvements, and retest the same questions. | [Website](https://beatapi.io/geo) · [Get started](https://github.com/BeatAPI/BeatGEO#quick-start) |
+| [**BeatBrowser**](https://github.com/BeatAPI/BeatBrowser) | Connect compatible agents to your existing Chrome, keep your website logins, run background tasks, and take over when needed. | [Website](https://beatapi.io/browser) · [Get started](https://github.com/BeatAPI/BeatBrowser#quick-start) |
 
-Importing media, building on the Canvas, editing, previewing, and exporting stay local and do not require an API key. Add a BeatAPI key only when you want to generate or analyze media.
+### BeatDesign — create in your own workspace
 
-**[Open BeatDesign →](https://github.com/BeatAPI/BeatDesign)**
+An open-source, local-first workspace for AI image and video creation. Canvas, shared Assets, and the video Editor stay connected, while MCP-capable agents work on the same project you see. Local importing, arranging, editing, previewing, and exporting do not require an API key; remote generation and analysis use your configured provider.
 
-## One creative path
+### BeatGEO — understand how AI answers see your brand
 
-```text
-Prompt examples ───────────────┐
-                              ↓
-Local media ───────────→ BeatDesign ───→ Create, edit, export
-       ↓                      ↓
-Depth Video Studio      BeatAPI generation
-```
+An open-source GEO / AEO workspace for repeatable questions, real AI answers, visible citations, improvement actions, and comparable retests. BeatGEO is currently a local MVP / source preview, with ChatGPT collection smoke-tested; engine support and unattended operation have separate validation limits. BeatBrowser handles browser collection, while BeatAPI can support research and model analysis.
 
-| Start here | What it gives you |
-| --- | --- |
-| [**BeatDesign**](https://github.com/BeatAPI/BeatDesign) | The open-source, local-first workspace for image and video creation |
-| [**Depth Video Studio**](https://github.com/BeatAPI/depth-video-studio) | Zero-install depth maps, pose skeletons, and face clouds for AI motion control — [try it in your browser](https://beatapi.github.io/depth-video-studio/) |
-| [**Awesome MiniMax H3 Prompts**](https://github.com/BeatAPI/awesome-minimax-h3-prompts) | 300 curated prompts with playable examples and creator attribution |
-| [**BeatAPI CLI**](https://github.com/BeatAPI/beatapi-cli) | TypeScript client and CLI for running BeatAPI generation workflows |
+### BeatBrowser — your Chrome, now an agent browser
 
-## The generation layer behind the tools
+A free, open-source Chrome extension and local bridge. Use compatible agents with the Chrome profile you already use, without moving your logins to a new browser. Background task windows provide progress, pause, and human takeover. Normal local browser tools do not require a BeatBrowser account or API key; your agent uses its own model access.
 
-[BeatAPI](https://beatapi.io) provides the hosted generation layer when a local workflow needs a model: asynchronous tasks, files, provider routing, credits, webhooks, logs, and auditable results.
+## The capability layer behind the workspaces
 
-The boundary is simple: **creative projects stay in the local workspace; paid generation runs through the API only when requested.**
+[BeatAPI](https://beatapi.io) provides access to text, image, and video models, Social Data, SEO Data, and Web Search. Discover a capability, inspect its input contract, and run it with one API key through REST, the CLI / SDK, or a compatible MCP host.
+
+Use local tools on their own, and add API access when a task needs hosted models or data. Paid API calls use your BeatAPI balance; each project's README explains its current capabilities, setup, and limits.
+
+- [**BeatAPI CLI & TypeScript SDK**](https://github.com/BeatAPI/beatapi-cli) — discover and run models, data APIs, and workflows from terminal or code.
+- [**API examples**](https://github.com/BeatAPI/beatapi-examples) — runnable integration examples.
+- [**Agent plugin**](https://github.com/BeatAPI/beatapi-agent-plugin) — BeatAPI access for supported agent hosts.
+
+## More tools and resources
+
+- [**Depth Video Studio**](https://github.com/BeatAPI/depth-video-studio) — browser-based depth maps, pose skeletons, and face clouds for AI motion control. [Try it](https://beatapi.io/depth-video-studio).
+- [**MiniMax H3 Prompt Library**](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — curated video prompts with playable examples and creator attribution.
 
 <div align="center">
   <sub><a href="https://beatapi.io">Website</a> · <a href="https://docs.beatapi.io">API Docs</a> · <a href="https://x.com/BeatAPIio">@BeatAPIio</a></sub>
