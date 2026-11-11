@@ -9,6 +9,10 @@
     <a href="https://beatapi.io">BeatAPI</a> ·
     <a href="https://docs.beatapi.io">API Docs</a>
   </p>
+  <p>
+    <a href="https://discord.gg/xkXnkj6Cm9?utm_source=github&amp;utm_medium=social&amp;utm_campaign=discord_community&amp;utm_content=org_readme_badge"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white" alt="Join the BeatAPI Discord community" /></a>
+  </p>
+  <p>Join the BeatAPI Discord community for questions, project discussions, and feedback.</p>
 </div>
 
 ---
@@ -49,5 +53,5 @@ Use local tools on their own, and add API access when a task needs hosted models
 - [**MiniMax H3 Prompt Library**](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — curated video prompts with playable examples and creator attribution.
 
 <div align="center">
-  <sub><a href="https://beatapi.io">Website</a> · <a href="https://docs.beatapi.io">API Docs</a> · <a href="https://x.com/BeatAPIio">@BeatAPIio</a></sub>
+  <sub><a href="https://beatapi.io">Website</a> · <a href="https://docs.beatapi.io">API Docs</a> · <a href="https://x.com/BeatAPIio">@BeatAPIio</a> · <a href="https://discord.gg/xkXnkj6Cm9?utm_source=github&amp;utm_medium=social&amp;utm_campaign=discord_community&amp;utm_content=org_readme_footer">Discord</a></sub>
 </div>
