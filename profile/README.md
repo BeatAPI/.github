@@ -51,6 +51,7 @@ Use local tools on their own, and add API access when a task needs hosted models
 
 - [**Depth Video Studio**](https://github.com/BeatAPI/depth-video-studio) — browser-based depth maps, pose skeletons, and face clouds for AI motion control. [Try it](https://beatapi.io/depth-video-studio).
 - [**MiniMax H3 Prompt Library**](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — curated video prompts with playable examples and creator attribution.
+- [awesome-happywan-prompts](https://github.com/BeatAPI/awesome-happywan-prompts) — 200+ sourced video examples, including 45-second clips and creator-published prompts. [HappyWan API](https://beatapi.io/happywan-api). [Hosted MCP](https://beatapi.io/mcp).
 
 <div align="center">
   <sub><a href="https://beatapi.io">Website</a> · <a href="https://docs.beatapi.io">API Docs</a> · <a href="https://x.com/BeatAPIio">@BeatAPIio</a> · <a href="https://discord.gg/xkXnkj6Cm9?utm_source=github&amp;utm_medium=social&amp;utm_campaign=discord_community&amp;utm_content=org_readme_footer">Discord</a></sub>
